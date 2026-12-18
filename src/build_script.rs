@@ -125,5 +125,5 @@ fn is_valid_git_hash(s: &str) -> bool {
 
 fn get_build_timestamp() -> String {
     jiff::fmt::rfc2822::to_string(&jiff::ZonedDateTime::now())
-        .expect("what the fuck wrong with your clock")
+        .expect("what the fuck is wrong with your clock")
 }
