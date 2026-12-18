@@ -5,7 +5,6 @@ use std::{
     path::Path,
 };
 
-use chrono::Local;
 use cloneable_errors::{ErrorContext, ResContext, bail};
 
 struct GitMetadata {
@@ -125,5 +124,6 @@ fn is_valid_git_hash(s: &str) -> bool {
 }
 
 fn get_build_timestamp() -> String {
-    Local::now().to_rfc2822()
+    jiff::fmt::rfc2822::to_string(&jiff::ZonedDateTime::now())
+        .expect("what the fuck wrong with your clock")
 }

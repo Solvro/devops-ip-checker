@@ -25,8 +25,8 @@ tracing-subscriber = "0.3.23"
 webpki-roots = "1.0.9"
 
 [build-dependencies]
-chrono = { version = "0.4.45", default-features = false, features = ["std", "clock"] }
 cloneable_errors = "3.0.0"
+jiff = { version = "1.1.1", default-features = false, features = ["std"] }
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
